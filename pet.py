@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 class Pet: # Create the pet class
     def __init__(self, name): # Initialize the instance
         self.name = "Waffles" # Stored the pet's name to call upon later
